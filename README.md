@@ -1,3 +1,5 @@
+Note: This PCB stator design credits goes to Mr.Carl Bugeja
+
 This repository contains the KiCAD design and Gerber files for a 6-pole, 3-phase Brushless DC (BLDC) motor where the stator is integrated directly into the PCB. This design was heavily inspired by the pioneering work of Carl Bugeja.
 
 Technical Specifications:
